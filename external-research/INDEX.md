@@ -2,3 +2,27 @@
 
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
+
+Last swept: 2026-11-21 (FULL, first pass, by /gr in /lanes:fullscan). PCGamingWiki and Destructoid refused the reader (403), so lines from them are `[reported]`.
+
+## Engine and modding
+- UE3, package version 673; UModel supports meshes, textures, animations, static meshes - https://www.gildor.org/projects/umodel/compat - checked 2026-11-21 - new - [verified 2026-11-21]
+- Not on UE Explorer's confirmed list - https://github.com/EliotVU/Unreal-Library - checked 2026-11-21 - new - [verified 2026-11-21]
+- Steam page (Premium Edition, 24 Oct 2013): DX9.0c, no third-party DRM notice, no 64-bit mention - https://store.steampowered.com/app/245280/ - checked 2026-11-21 - new - [verified 2026-11-21]
+- The exe is 32-bit (Binaries\Win32) - from the Helix page - [hypothesis]
+- Ini: [SystemSettings] in MonkeyEngine.ini - MaxSmoothedFrameRate=62 (frame cap), bSmoothFrameRate=FALSE, MotionBlur, ResX/ResY - https://steamcommunity.com/app/245280/discussions/0/792924952449363902 - checked 2026-11-21 - new - [verified 2026-11-21]
+- Config folder: Documents\My Games\UnrealEngine3\MonkeyGame\Config - https://phpbb.wsgf.org/blog/imusrt/2015/04/18/enslaved-odyssey-west-2013-manual-plp-instructions - checked 2026-11-21 - new - [reported]
+- Essential Fix Collection (replacement MonkeyGame config: 1440p/4K, shadow banding, anisotropy) - https://community.pcgamingwiki.com/files/file/2039-enslaved-odyssey-to-the-west-essential-fix-collection - checked 2026-11-21 - new - [reported]
+- Port report: the frame cap can be lifted - https://www.destructoid.com/pc-port-report-enslaved-odyssey-to-the-west/ - checked 2026-11-21 - new - [reported] (403)
+- PCGamingWiki page - https://www.pcgamingwiki.com/wiki/Enslaved:_Odyssey_to_the_West - checked 2026-11-21 - new - [reported] (403)
+- Whether physics is tied to frame rate above 60 FPS: unknown, needs a test - [hypothesis]
+
+## Stereo and VR
+- HelixMod 3D Vision fix by eqzitara (Dec 2013, v1.01 Steam): ShaderOverride in Binaries\Win32, a separate one for the Pigsy DLC; motion blur must be off; F3/F4 convergence; some HUD at wrong depth - https://helixmod.blogspot.com/2013/10/enslaved-odyssey-to-west.html - checked 2026-11-21 - new - [verified 2026-11-21]
+- Not on the VorpX supported-games list - https://www.vorpx.com/supported-games/ - checked 2026-11-21 - new - [verified 2026-11-21]
+
+## Searched, nothing found (2026-11-21)
+Free camera, FOV or first-person mod or Cheat Engine table; Flawless Widescreen; Luke Ross R.E.A.L.; Geo-3D / 3Dmigoto; console unlock; DRM-wrapper details; any UE3 VR injector.
+
+## Best first step [hypothesis]
+Stereo was solved once (the Helix shader fix), so the shaders are understood. Next: confirm a console unlock, and test physics and timing with the frame cap lifted. Then a d3d9 / camera-hook injector.
