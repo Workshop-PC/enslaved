@@ -3,7 +3,7 @@
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
 
-Last swept: 2026-11-21 (FULL, first pass, by /gr in /lanes:fullscan). PCGamingWiki and Destructoid refused the reader (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
+Last swept: 2026-11-29 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. PCGamingWiki and Destructoid refused the reader (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
 
 ## Engine and modding
 - UE3, package version 673; UModel supports meshes, textures, animations, static meshes - https://www.gildor.org/projects/umodel/compat - checked 2026-11-21 - new - [reported]
@@ -26,3 +26,9 @@ Free camera, FOV or first-person mod or Cheat Engine table; Flawless Widescreen;
 
 ## Best first step [hypothesis]
 Stereo was solved once (the Helix shader fix), so the shaders are understood. Next: confirm a console unlock, and test physics and timing with the frame cap lifted. Then a d3d9 / camera-hook injector.
+
+## Check-in 2026-11-29
+- PCGamingWiki edit 2026-11-24 (read through its API; the earlier line says the page gave 403, the API answers): the "Enhanced cutscene videos" mod's "Larger file size" downloads are broken (Part 1 corrupted, Part 2's final cutscene does not play, so the game skips to the credits after Mission 14); use the "Smaller file size" parts - https://www.pcgamingwiki.com/wiki/Enslaved:_Odyssey_to_the_West - checked 2026-11-29 - not for us - [reported]
+- Still not on the VorpX supported-games list - https://www.vorpx.com/supported-games/ - checked 2026-11-29 - [reported]
+- Searched again, nothing found: VR mod, free camera, FOV mod, Luke Ross, Flat2VR, a UE3 VR injector (web search and GitHub search) - checked 2026-11-29 - [reported]
+- A third-party VR mod for another 32-bit D3D9 game (Psychonauts, 2005) uses a d3d9 proxy into a DXVK fork with an OpenXR session; see the library inbox drop `2026-11-29-gr-dxvk-openxr-d3d9-vr-pattern.md` - checked 2026-11-29 - new - [reported]; with the matrix registers already known from the shipped `.usf` sources, the same route could fit this game - [hypothesis]
